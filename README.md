@@ -1,13 +1,12 @@
 # Denoising Low-Latitude Ionograms Without Losing Spread-F Echoes
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35451-b31b1b?logo=arxiv&logoColor=white)](https://doi.org/10.48550/arXiv.2611.35451)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 
-This is a heuristic denoiser designed to remove noise from the ionogram images of the SEALION network of NICT. Spread-F cases were especially considered during the design process. The variety of cases where the denoiser works, and its failure modes, are discussed in the [arXiv paper]().
+This is a heuristic denoiser designed to remove noise from the ionogram images of the SEALION network of NICT. Spread-F cases were especially considered during the design process. The variety of cases where the denoiser works, and its failure modes, are discussed in the [arXiv paper](https://doi.org/10.48550/arXiv.2611.35451).
 
 ![Steps of the denoiser on a spread-F frame](figures/fig1_method.png)
 *Steps of the denoiser on a spread-F frame (CPN 2025-08-23 15:05 UTC).*
-
-### Usage
 
 | File                          | Content                                                                                 |
 | ----------------------------- | --------------------------------------------------------------------------------------- |
@@ -17,8 +16,8 @@ This is a heuristic denoiser designed to remove noise from the ionogram images o
 ```bash
 git clone https://github.com/Mert-chan/ionogram-denoiser.git
 cd ionogram-denoiser
-python -m venv .venv            # Python 3.12
-source .venv/bin/activate       # Windows: .venv\Scripts\activate
+python -m venv .venv         
+source .venv/bin/activate   
 pip install -r requirements.txt
 ```
 
